@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sundaycanasta.kalmarium.com/sitemap.xml
