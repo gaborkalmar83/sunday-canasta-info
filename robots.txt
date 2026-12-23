@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://sundaycanasta.kalmarium.com/sitemap.xml
+Sitemap: https://gaborkalmar83.github.io/sunday-canasta-info/sitemap.xml
